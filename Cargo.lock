@@ -739,9 +739,9 @@ checksum = "0ce7134b9999ecaf8bcd65542e436736ef32ddca1b3e06094cb6ec5755203b80"
 
 [[package]]
 name = "flapigen"
-version = "0.8.0"
+version = "0.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c7cec3e9eb2b8b9da20b3fed61b620e9cf5c54812caa2e5d47c015d5f5941eb3"
+checksum = "24e207ce835ff1db3d9c865119dc289e19d50a0c9943d8d6fd53d8ab4243a649"
 dependencies = [
  "bitflags 2.6.0",
  "heck",

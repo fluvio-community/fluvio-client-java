@@ -27,7 +27,7 @@ jobs:
             java: 16
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Install ${{ matrix.rust }}
         uses: actions-rs/toolchain@v1
         with:

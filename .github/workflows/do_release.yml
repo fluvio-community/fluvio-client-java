@@ -42,7 +42,7 @@ jobs:
         with:
           arguments: rust-deploy
       - name: "Upload Rust Static lib"
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: "macos-latest-libs"
           path: ./fluvio/libs/
